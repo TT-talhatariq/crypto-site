@@ -17,7 +17,7 @@ A secure crypto payment system that allows users to pay rent or make deposits us
 ### Clone
 
 ```
-   git clone https://gitlab.com/dex-platform-group/Real-Estate-Project
+   git clone https://gitlab.com/technical-manager-group/real-estate-project
 ```
 
 ### Install dependencies
